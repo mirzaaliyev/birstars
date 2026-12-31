@@ -93,3 +93,6 @@ npx wrangler dev                      # локальная копия базы, 
 Сайт откроется на `http://localhost:8788`.
 
 Шрифт Onest (лицензия OFL, `public/assets/fonts/OFL.txt`) подключён локально и урезан до латиницы, азербайджанских букв и кириллицы.
+
+## Для Claude и Codex
+Правила работы с репозиторием: [AGENTS.md](AGENTS.md) (`CLAUDE.md` на него ссылается).
